@@ -1,6 +1,6 @@
 // Russian Daily: cache only the local application shell, never third-party audio.
 // Change VERSION if the offline shell or icons are changed in a future release.
-const VERSION = '09b7f16f142e';
+const VERSION = 'shrimp-v1-20261210';
 const ROOT = new URL(self.registration.scope);
 const PREFIX = 'russian-daily-pwa:' + ROOT.href + ':';
 const CACHE = PREFIX + VERSION;
